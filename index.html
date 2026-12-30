@@ -10,6 +10,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Source+Sans+3:wght@400;500;600;700&display=swap">
 <style>
+/*site-css*/
+.site{position:sticky;top:0;z-index:9;display:flex;align-items:center;gap:28px;padding:10px max(20px,calc((100vw - 1240px)/2));background:#171413f5;border-bottom:1px solid #62503d;color:#f3ebdf;font:17px/1.55 Cinzel,Georgia,serif}
+.site,.site *{box-sizing:border-box;min-width:0}.site>*{flex:none}
+.site a{text-decoration:none;color:inherit}
+.site .site-logo{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px;line-height:1.15;white-space:nowrap}.site-logo svg{display:block;height:42px;width:auto;flex:none}.site-logo i{font-style:normal}
+.site nav{display:flex;gap:26px;margin-left:auto}.site nav a{padding:9px 0 7px;border-bottom:2px solid transparent;white-space:nowrap}.site nav a:hover{color:#d4b578}.site nav [aria-current]{color:#d4b578;border-color:#d4b578}
+.site .site-join{display:inline-flex;align-items:center;min-height:44px;padding:6px 18px;background:#d4b578;color:#171413;font:700 16px/1.55 "Source Sans 3",system-ui,sans-serif;border-radius:4px;white-space:nowrap}.site .site-join:hover{background:#ecd6a5}
+.site-btn{display:none;width:44px;height:44px;padding:9px;margin:0;color:#f3ebdf;background:none;border:1px solid #62503d;border-radius:4px;cursor:pointer}.site-btn svg{display:block;width:100%;height:100%}
+@media(max-width:1080px){.site{gap:12px}.site .site-join{margin-left:auto}.site-btn{display:block}.site nav{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;gap:0;margin:0;padding:6px 20px 14px;background:#171413;border-bottom:1px solid #62503d;box-shadow:0 18px 30px #0009}.site nav.open{display:flex}.site nav a{padding:12px 0;font-size:18px;border-bottom:1px solid #43372c}.site nav a:last-child{border:0}}
+@media(max-width:480px){.site .site-logo{font-size:17px;gap:10px}.site-logo i{display:block}}
+@media(max-width:360px){.site{gap:8px;padding-inline:14px}.site .site-join{padding-inline:12px}}
+/*end site-css*/
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:#171413;color-scheme:dark}
 .rz{--bg:#171413;--up:#221d1a;--line:#43372c;--edge:#62503d;--ink:#f3ebdf;--soft:#c3b7a9;--gold:#d4b578;--foil:linear-gradient(#ecd6a5 15%,#c09a55 62%,#d9b979);--gut:max(20px,calc((100vw - 1240px)/2));
@@ -29,13 +41,8 @@ ul{list-style:none;margin:0;padding:0}
 .btn.o:hover{border-color:var(--gold);color:var(--gold)}
 .row{display:flex;flex-wrap:wrap;gap:12px}
 
-.top{position:sticky;top:0;z-index:9;display:flex;align-items:center;gap:28px;padding:10px var(--gut);background:#171413f2;border-bottom:1px solid var(--edge)}
 .logo{display:flex;align-items:center;gap:12px;font:700 20px Cinzel,Georgia,serif;text-decoration:none;white-space:nowrap}
 .logo svg{height:42px;width:auto;flex:none}
-.top nav{display:flex;gap:26px;margin-left:auto}
-.top nav a{font-family:Cinzel,Georgia,serif;text-decoration:none;padding:10px 0}
-.top nav a:hover{color:var(--gold)}
-.top .btn{min-height:44px;font-size:16px;padding:6px 18px}
 
 .hero{position:relative;min-height:min(860px,calc(100svh - 65px));display:flex;align-items:center;padding:64px var(--gut) 84px;overflow:hidden;isolation:isolate}
 .hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 60%;z-index:-2}
@@ -113,12 +120,11 @@ ul{list-style:none;margin:0;padding:0}
 .foot nav a:hover{color:var(--gold)}
 .foot p{flex-basis:100%;font-size:15px}
 
-@media(max-width:1000px){.top nav{display:none}.top .btn{margin-left:auto}}
 @media(max-width:900px){
 .hero{align-items:flex-end;min-height:calc(100svh - 65px);padding:46svh var(--gut) 40px}
 .hero .bg{height:64%;object-position:76% 50%}
 .hero::before{background:linear-gradient(0deg,#171413 42%,#17141300 72%)}
-.top .btn span{display:none}.hero .row{width:100%}.hero .in{gap:16px}.hero .btn{flex:1 1 100%}
+.hero .row{width:100%}.hero .in{gap:16px}.hero .btn{flex:1 1 100%}
 .hero h1{font-size:clamp(38px,12.6vw,64px)}
 .pick{padding-top:48px}
 .cls{height:auto;margin:0;padding:0 12px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
@@ -137,18 +143,15 @@ ul{list-style:none;margin:0;padding:0}
 .labs::before{background:linear-gradient(#171413 0,#0f0c0a00 70px,#0f0c0a00 240px,#0f0c0a 430px)}
 }
 @media(min-width:560px) and (max-width:900px){.cls li{aspect-ratio:1}.hero .btn{flex:0 1 auto}}
-@media(max-width:380px){.logo{font-size:16px;gap:8px}.logo svg{height:34px}.top{gap:10px;padding-inline:14px}.top .btn{padding-inline:12px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 }
 @keyframes wake{50%{opacity:.35;box-shadow:0 0 4px 1px #ff8a1f55}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body><div class="rz">
 
-<header class="top">
-<a class="logo" href="#top"><svg viewBox="80 60 580 770" fill="#fff" aria-hidden="true"><path fill-rule="evenodd" d="M370 72Q400 78 465 150C500 215 520 300 566 398L428 556 516 392Q505 355 370 222 235 355 224 392L320 556 176 398C222 300 240 215 278 150Q340 78 370 72Z"/><path d="M268 344 354 388 316 420Q284 408 268 344ZM474 344 388 388 426 420Q458 408 474 344ZM192 460 240 512 176 546Q156 566 164 600L196 738 92 576ZM550 460 502 512 566 546Q586 566 578 600L546 738 648 576Z"/><path fill-rule="evenodd" d="M180 564H562L502 816H242ZM322 640 278 690 322 742 330 715 308 690 332 662ZM382 612 334 762 354 768 402 618ZM418 640 462 690 418 742 408 715 432 690 408 662Z"/></svg>RazTech Renegades</a>
-<nav aria-label="Main"><a href="#classes">Class guides</a><a href="#leveling">Leveling</a><a href="#library">Library</a><a href="#community">Community</a><a href="#labs">RazTech Labs</a></nav>
-<a class="btn" href="https://discord.gg/Hj6aRpqEvM"><span>Join&nbsp;</span>Discord</a>
-</header>
+<!--site-header-->
+<header class="site"><a class="site-logo" href="#top" aria-label="RazTech Renegades home"><svg viewBox="80 60 580 770" fill="#fff" aria-hidden="true"><path fill-rule="evenodd" d="M370 72Q400 78 465 150C500 215 520 300 566 398L428 556 516 392Q505 355 370 222 235 355 224 392L320 556 176 398C222 300 240 215 278 150Q340 78 370 72Z"/><path d="M268 344 354 388 316 420Q284 408 268 344ZM474 344 388 388 426 420Q458 408 474 344ZM192 460 240 512 176 546Q156 566 164 600L196 738 92 576ZM550 460 502 512 566 546Q586 566 578 600L546 738 648 576Z"/><path fill-rule="evenodd" d="M180 564H562L502 816H242ZM322 640 278 690 322 742 330 715 308 690 332 662ZM382 612 334 762 354 768 402 618ZM418 640 462 690 418 742 408 715 432 690 408 662Z"/></svg><span>RazTech <i>Renegades</i></span></a><nav id="site-menu" aria-label="Main" onclick="this.classList.remove('open');this.nextElementSibling.nextElementSibling.setAttribute('aria-expanded',false)"><a href="https://guides.raztech.online/">Class gear</a><a href="https://guides.raztech.online/leveling/">Leveling</a><a href="https://guides.raztech.online/professions/">Professions</a><a href="#community">Community</a><a href="#labs">RazTech Labs</a></nav><a class="site-join" href="https://guides.raztech.online/join/">Join free</a><button type="button" class="site-btn" aria-label="Menu" aria-controls="site-menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('site-menu').classList.toggle('open'))"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg></button></header>
+<!--end site-header-->
 
 <main id="top">
 <section class="hero">
