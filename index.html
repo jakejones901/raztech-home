@@ -83,6 +83,7 @@ ul{list-style:none;margin:0;padding:0}
 .dial output{font:700 46px/1 Cinzel,Georgia,serif;color:var(--gold)}
 .dial input{width:100%;height:44px;margin:0;accent-color:var(--gold);cursor:pointer}
 .dial h3{font-size:clamp(24px,3vw,34px)}
+#bis{margin-top:4px;padding:12px 16px;background:#2a221b;border:1px solid var(--gold);border-radius:4px}#bis[hidden]{display:none}#bis b{color:var(--gold);font-family:Cinzel,Georgia,serif}#bis a{color:var(--gold);font-weight:600;text-underline-offset:3px}
 
 .lib{padding:88px var(--gut) 96px;background:var(--up);border-block:1px solid var(--line)}
 .lib header{display:grid;gap:12px;margin-bottom:36px}
@@ -181,6 +182,7 @@ ul{list-style:none;margin:0;padding:0}
 <input id="lv" type="range" min="1" max="60" value="20">
 <h3 id="zone" aria-live="polite">Stonetalon Mountains</h3>
 <p id="next">Next stop: Ashenvale at level 24</p>
+<p id="bis" hidden><b>Dungeon time.</b> You can start running dungeons for your pre-BiS gear now. <a href="https://guides.raztech.online/dungeons/">See the dungeon guides</a></p>
 </div>
 <a class="btn" id="golv" href="https://guides.raztech.online/leveling/#horde">Open the leveling guide</a>
 </div>
@@ -236,7 +238,8 @@ h:[[1,"Your starting zone"],[10,"The Barrens"],[20,"Stonetalon Mountains"],[24,"
 let side="h";
 const show=()=>{const v=+$("lv").value,r=routes[side];let i=r.length-1;while(r[i][0]>v)i--;
 $("lvo").textContent=v;$("zone").textContent=v==60?"You made it to 60":r[i][1];
-$("next").textContent=v==60?"Time to pick up your pre-raid gear.":r[i+1]?`Next stop: ${r[i+1][1]} at level ${r[i+1][0]}`:"Last stop before 60.";
+$("next").textContent=v==60?"No more stops. Raids are next.":r[i+1]?`Next stop: ${r[i+1][1]} at level ${r[i+1][0]}`:"Last stop before 60.";
+$("bis").hidden=v<50;
 $("s-a").setAttribute("aria-pressed",side=="a");$("s-h").setAttribute("aria-pressed",side=="h");
 $("golv").href="https://guides.raztech.online/leveling/#"+(side=="a"?"alliance":"horde")};
 $("lv").addEventListener("input",show);
