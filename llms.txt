@@ -1,0 +1,19 @@
+# RazTech Renegades
+
+> A friendly World of Warcraft: Forever community with free guides, for first-timers and experienced players. Fan made, not affiliated with Blizzard Entertainment.
+
+- Membership is free. Members also get raid gear lists for all 40 builds, profession specialization guides and checklists.
+- RazTech Labs, a section on home automation, self-hosting and running AI at home, is coming soon.
+
+## Guides
+- [Class gear](https://guides.raztech.online/): pre-raid BiS gear for all nine classes and 40 builds
+- [Leveling](https://guides.raztech.online/leveling/): a zone-by-zone route from 1 to 60 for Alliance and Horde
+- [Professions](https://guides.raztech.online/professions/): all 12 professions from 1 to 300
+- [Dungeons](https://guides.raztech.online/dungeons/): route maps and bosses for all 29 dungeons
+- [Raids](https://guides.raztech.online/raids/): Barrow Deeps, Hyjal Summit and Onyxia's Lair
+- [Tools](https://guides.raztech.online/tools/): raid and leveling consumables calculators
+- [Every guide page](https://guides.raztech.online/llms.txt)
+
+## Join
+- [Free membership](https://guides.raztech.online/join/)
+- [Discord](https://discord.gg/Hj6aRpqEvM)
